@@ -2,4 +2,4 @@
 
 
 
-# [Setting Up a Development Environment
+# Setting Up a Development Environment
